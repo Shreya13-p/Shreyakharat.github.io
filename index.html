@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Shreya — AI & DS Portfolio</title>
+
+    <style>
+        :root {
+            --bg: #f5f9ff;
+            --card: #ffffff;
+            --accent: #0b63d6;
+            --muted: #6b7280;
+            --glass: rgba(255, 255, 255, 0.6);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial;
+            margin: 0;
+            background: linear-gradient(180deg, var(--bg), #eef6ff);
+            color: #0f172a;
+        }
+
+        .container {
+            max-width: 980px;
+            margin: 28px auto;
+            padding: 24px;
+        }
+
+        header {
+            display: flex;
+            gap: 16px;
+            align-items: center;
+        }
+
+        .avatar {
+            width: 96px;
+            height: 96px;
+            border-radius: 14px;
+            background: linear-gradient(135deg, var(--accent), #4aa3ff);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 700;
+            font-size: 28px;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        p.lead {
+            color: var(--muted);
+            margin: 6px 0 18px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 320px;
+            gap: 20px;
+        }
+
+        .card {
+            background: var(--card);
+            border-radius: 12px;
+            padding: 18px;
+            box-shadow: 0 6px 20px rgba(11, 99, 214, 0.06);
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill {
+            padding: 6px 10px;
+            border-radius: 999px;
+            background: linear-gradient(90deg, #eef6ff, #ffffff);
+            border: 1px solid #e6f0ff;
+            color: #08306b;
+            font-weight: 600;
+            font-size: 13px;
+        }
+
+        .section-title {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .projects {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .project {
+            border-radius: 10px;
+            padding: 12px;
+            background: linear-gradient(180deg, #ffffff, #fbfdff);
+            border: 1px solid #eef6ff;
+        }
+
+        .project h4 {
+            margin: 0;
+            font-size: 16px;
+        }
+
+        .project p {
+            margin: 6px 0;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .meta {
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        .cta {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            padding: 10px 14px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        footer {
+            margin-top: 18px;
+            text-align: center;
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        a.link {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        .contact-list {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .download {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+        }
+
+        @media (max-width: 880px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+
+            .card {
+                padding: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <div class="avatar">N</div>
+            <div>
+                <h1>SHREYA — AI &amp; Data Science Student</h1>
+                <p class="lead">Second year B.Tech (AI & DS) • Passionate about Machine Learning, Web Dev, and Real-Time Systems</p>
+
+                <div style="display:flex;gap:8px;align-items:center">
+                    <a class="cta" href="#projects">View Projects</a>
+                    <a class="link" href="#contact" style="margin-left:10px">Contact</a>
+                </div>
+            </div>
+        </header>
+
+        <main style="margin-top:18px">
+            <div class="grid">
+
+                <!-- LEFT COLUMN -->
+                <div>
+
+                    <!-- ABOUT -->
+                    <section class="card">
+                        <div class="section-title">
+                            <h3>About Me</h3>
+                            <span class="meta">Pune, India</span>
+                        </div>
+
+                        <p>I am Shreya, a Second Year B.Tech student in Artificial Intelligence &amp; Data Science. I build small projects and enjoy solving real-world problems using code and data.</p>
+
+                        <div style="margin-top:12px">
+                            <strong>Skills</strong>
+                            <div class="skills" style="margin-top:8px">
+                                <div class="skill">Python</div>
+                                <div class="skill">C++</div>
+                                <div class="skill">HTML / CSS</div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- PROJECTS -->
+                    <section id="projects" class="card" style="margin-top:16px">
+                        <div class="section-title">
+                            <h3>Projects</h3>
+                            <a href="https://github.com/your-username" target="_blank" class="link">GitHub</a>
+                        </div>
+
+                        <div class="projects">
+                            <article class="project">
+                                <h4>Smart Cafe System</h4>
+                                <p class="meta">HTML • CSS • JavaScript</p>
+                                <p>A Smart Cafe System allows customers to browse the menu, place orders, and make payments easily.</p>
+
+                                <p>
+                                    <strong>Link:</strong>
+                                    <a class="link" href="https://chic-croquembouche-24cda3.netlify.app/menu.html" target="_blank">
+                                        Smart Cafe Demo
+                                    </a>
+                                </p>
+                            </article>
+                        </div>
+                    </section>
+
+                    <!-- CERTIFICATIONS -->
+                    <section class="card" style="margin-top:16px">
+                        <div class="section-title">
+                            <h3>Certifications</h3>
+                            <span class="meta">Selected</span>
+                        </div>
+
+                        <ul>
+                            <li>Python Basics — Microsoft</li>
+                            <li>AI Internship — DelXN</li>
+                            <li>Machine Learning Fundamentals — Microsoft</li>
+                        </ul>
+                    </section>
+                </div>
+
+                <!-- RIGHT COLUMN -->
+                <aside>
+
+                    <!-- CONTACT -->
+                    <div id="contact" class="card">
+                        <h3>Contact</h3>
+                        <div class="contact-list">
+
+                            <div>
+                                <strong>Email:</strong>
+                                <a class="link" href="mailto:shreyakharat759@gmail.com">
+                                    shreyakharat759@gmail.com
+                                </a>
+                            </div>
+
+                            <div><strong>Phone:</strong> +91-9284732494</div>
+
+                            <div>
+                                <strong>LinkedIn:</strong>
+                                <a class="link" href="www.linkedin.com/in/" target="_blank">www.linkedin.com/in/</a>
+                            </div>
+
+                            <div style="margin-top:12px" class="download">
+                                <a class="cta" href="#" target="_blank">Download Resume (PDF)</a>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- BIO -->
+                    <div class="card" style="margin-top:14px">
+                        <h3>Quick Bio</h3>
+                        <p class="meta">I love learning new AI tools, building projects, and participating in hackathons. Looking for internships and collaborative projects.</p>
+                    </div>
+
+                    <!-- EDUCATION -->
+                    <div class="card" style="margin-top:14px">
+                        <h3>Education</h3>
+                        <p class="meta">B.Tech — AI &amp; Data Science (SY) — Zeal College</p>
+                        <p>Relevant coursework: Data Structures, Machine Learning Basics, Database Systems, Web Development</p>
+                    </div>
+
+                </aside>
+            </div>
+        </main>
+
+        <footer>
+            © 2025 SHREYA • Built with HTML &amp; CSS •
+            <a class="link" href="#">Download as PDF</a>
+        </footer>
+
+    </div>
+
+</body>
+
+</html>
